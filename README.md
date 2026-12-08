@@ -88,7 +88,7 @@
 
 - **BSc in Telecommunication Systems Engineering** — Universidad CEU San Pablo, with an Erasmus semester at Politecnico di Milano.
 - Currently on the **MSc in Financial Technologies** at ICAI (Universidad Pontificia Comillas), working at the intersection of engineering and finance.
-- **Currently:** preparing for CFA Level I and completing Bloomberg for Education.
+- **Currently:** preparing for CFA Level I.
 - Previously a **Technology Consulting intern at PwC Spain**: technology due diligence for a financial institution, document automation, and an AI adoption plan for a multinational group.
 
 ### 🛰️ TelecoSLM
