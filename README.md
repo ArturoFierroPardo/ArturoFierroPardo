@@ -15,12 +15,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=21&duration=3400&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=46&lines=fine-tuning+y+evaluaci%C3%B3n+de+modelos+de+lenguaje;pipelines+de+datos+en+AWS;donde+la+ingenier%C3%ADa+se+cruza+con+las+finanzas" alt="" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=21&duration=3400&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=46&lines=fine-tuning+y+evaluaci%C3%B3n+de+modelos+de+lenguaje;tecnolog%C3%ADa+para+banca+y+pagos;donde+la+ingenier%C3%ADa+se+cruza+con+las+finanzas" alt="" />
 </p>
 
 - **Ingeniería de Sistemas de Telecomunicación** — Universidad CEU San Pablo, con un semestre Erasmus en el Politecnico di Milano.
-- Cursando el **Máster en Tecnologías Financieras** en ICAI (Universidad Pontificia Comillas), en la intersección entre IA aplicada y finanzas.
-- **Ahora mismo:** un radar de crédito y valoración de las empresas del IBEX sobre AWS · preparando la certificación AWS Certified Data Engineer.
+- Cursando el **Máster en Tecnologías Financieras** en ICAI (Universidad Pontificia Comillas), en la intersección entre ingeniería y finanzas.
+- **Ahora mismo:** preparando el CFA Nivel I y cursando la formación de Bloomberg for Education.
 - Pasé por **Technology Consulting en PwC España**: due diligence tecnológica de una entidad financiera, automatización documental y plan de adopción de IA para un grupo multinacional.
 
 ### 🛰️ TelecoSLM
@@ -36,7 +36,7 @@
 |---|---|
 | **Fine-tuning** | LoRA sobre Qwen 3 1.7B con un corpus propio de telecomunicaciones en español — ROUGE-L de 0,159 → **0,286**, BERTScore **0,895** |
 | **Evaluación comparativa** | LLM, SLM y Mini-SLM sobre WebNLG, ToTTo y KELM — la diferencia de ROUGE-L entre el mejor LLM y el mejor SLM es de **0,005 a 0,012**, respaldada por tests de Friedman, Nemenyi y Wilcoxon |
-| **Despliegue** | Cuantización Q4_K_M GGUF (**1,1 GB**), **9,6 tokens/s** en CPU de portátil, app en Flutter en Google Play y modelo liberado en Hugging Face bajo licencia MIT |
+| **Despliegue** | Cuantización Q4_K_M GGUF (**1,1 GB**), **9,6 tokens/s** en CPU de portátil, app en Flutter en Google Play y modelo liberado en Hugging Face bajo licencia Apache 2.0 |
 | **Validación** | Beta de 14 días con 12 usuarios — entre **4,1 y 4,7 sobre 5**, y un **88 %** lo recomendaría |
 
 > Trabajo de Fin de Grado, **10/10 con Matrícula de Honor**. Finalista en los **Premios Mondragon**: entre los 10 mejores de unos 400 trabajos al mejor proyecto en transformación digital.
@@ -45,7 +45,7 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| **Radar de crédito y valoración del IBEX** · *en curso* | Pipeline de datos end-to-end en AWS sobre las empresas cotizadas del IBEX, con ratios de crédito y de bolsa | `AWS` `Python` `SQL` |
+| **Radar de crédito y valoración del IBEX** · *próximamente* | Análisis de solvencia y valoración de las empresas cotizadas del IBEX: ratios de crédito y múltiplos de mercado | `Python` `SQL` |
 | **[Avatar: Battle for Freedom](https://github.com/ArturoFierroPardo/avatar-battle-for-freedom)** | Juego de estrategia por turnos en consola, con 102 pruebas, integración continua y [documentación publicada](https://arturofierropardo.github.io/avatar-battle-for-freedom/) | `Java` `Maven` `JUnit 5` `GitHub Actions` |
 
 ### 🧰 Stack
@@ -66,7 +66,7 @@
 - **Máster en Tecnologías Financieras** — ICAI, Universidad Pontificia Comillas · 2026–2027
 - **Grado en Ingeniería de Sistemas de Telecomunicación** — Universidad CEU San Pablo · Erasmus en el Politecnico di Milano
 - **Prácticas en Technology Consulting** — PwC España
-- **Certificaciones** — AWS Certified Data Engineer – Associate *(ene. 2027)* · CFA Nivel I *(may. 2027)* · Microsoft Azure Fundamentals
+- **Certificaciones** — CFA Nivel I *(may. 2027)* · Bloomberg for Education *(en curso)* · Microsoft Azure Fundamentals
 
 <br />
 
@@ -83,12 +83,12 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=21&duration=3400&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=46&lines=fine-tuning+and+benchmarking+language+models;data+pipelines+on+AWS;where+engineering+meets+finance" alt="" />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=21&duration=3400&pause=900&color=2F81F7&center=true&vCenter=true&width=680&height=46&lines=fine-tuning+and+benchmarking+language+models;technology+for+banking+and+payments;where+engineering+meets+finance" alt="" />
 </p>
 
 - **BSc in Telecommunication Systems Engineering** — Universidad CEU San Pablo, with an Erasmus semester at Politecnico di Milano.
-- Currently on the **MSc in Financial Technologies** at ICAI (Universidad Pontificia Comillas), working at the intersection of applied AI and finance.
-- **Currently:** a credit and valuation radar for IBEX-listed companies on AWS · preparing AWS Certified Data Engineer.
+- Currently on the **MSc in Financial Technologies** at ICAI (Universidad Pontificia Comillas), working at the intersection of engineering and finance.
+- **Currently:** preparing for CFA Level I and completing Bloomberg for Education.
 - Previously a **Technology Consulting intern at PwC Spain**: technology due diligence for a financial institution, document automation, and an AI adoption plan for a multinational group.
 
 ### 🛰️ TelecoSLM
@@ -104,7 +104,7 @@
 |---|---|
 | **Fine-tuning** | LoRA on Qwen 3 1.7B over a purpose-built Spanish telecoms corpus — ROUGE-L from 0.159 → **0.286**, BERTScore **0.895** |
 | **Benchmarking** | LLMs, SLMs and Mini-SLMs on WebNLG, ToTTo and KELM — the ROUGE-L gap between the best LLM and the best SLM is **0.005–0.012**, backed by Friedman, Nemenyi and Wilcoxon tests |
-| **Shipped** | Q4_K_M GGUF quantisation (**1.1 GB**), **9.6 tokens/s** on a laptop CPU, Flutter app published on Google Play, model released on Hugging Face under MIT |
+| **Shipped** | Q4_K_M GGUF quantisation (**1.1 GB**), **9.6 tokens/s** on a laptop CPU, Flutter app published on Google Play, model released on Hugging Face under Apache 2.0 |
 | **Validated** | 14-day beta with 12 users — **4.1 to 4.7 out of 5**, **88 %** would recommend it |
 
 > Final Degree Project, graded **10/10 with distinction**. Finalist at the **Mondragon Awards** — top 10 of around 400 entries for best final project in digital transformation.
@@ -113,7 +113,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **IBEX credit and valuation radar** · *in progress* | End-to-end data pipeline on AWS covering IBEX-listed companies, with credit and market ratios | `AWS` `Python` `SQL` |
+| **IBEX credit and valuation radar** · *coming soon* | Credit and valuation analysis of IBEX-listed companies: credit ratios and market multiples | `Python` `SQL` |
 | **[Avatar: Battle for Freedom](https://github.com/ArturoFierroPardo/avatar-battle-for-freedom)** | Turn-based strategy game for the console, with 102 tests, continuous integration and [published documentation](https://arturofierropardo.github.io/avatar-battle-for-freedom/) | `Java` `Maven` `JUnit 5` `GitHub Actions` |
 
 ### 🧰 Stack
@@ -134,7 +134,7 @@
 - **MSc in Financial Technologies** — ICAI, Universidad Pontificia Comillas · 2026–2027
 - **BSc in Telecommunication Systems Engineering** — Universidad CEU San Pablo · Erasmus at Politecnico di Milano
 - **Technology Consulting intern** — PwC Spain
-- **Certifications** — AWS Certified Data Engineer – Associate *(Jan 2027)* · CFA Level I *(May 2027)* · Microsoft Azure Fundamentals
+- **Certifications** — CFA Level I *(May 2027)* · Bloomberg for Education *(in progress)* · Microsoft Azure Fundamentals
 
 <br />
 
