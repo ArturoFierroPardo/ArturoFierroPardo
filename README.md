@@ -20,7 +20,7 @@
 
 - **Ingeniería de Sistemas de Telecomunicación** — Universidad CEU San Pablo, con un semestre Erasmus en el Politecnico di Milano.
 - Cursando el **Máster en Tecnologías Financieras** en ICAI (Universidad Pontificia Comillas), en la intersección entre ingeniería y finanzas.
-- **Ahora mismo:** preparando el CFA Nivel I y cursando la formación de Bloomberg for Education.
+- **Ahora mismo:** preparando el CFA Nivel I.
 - Pasé por **Technology Consulting en PwC España**: due diligence tecnológica de una entidad financiera, automatización documental y plan de adopción de IA para un grupo multinacional.
 
 ### 🛰️ TelecoSLM
